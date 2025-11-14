@@ -1,0 +1,24 @@
+{
+  "name": "home",
+  "route": "home",
+  "components": [
+    {
+      "type": "section-header",
+      "props": {
+        "label": "Dynamic Label",
+        "title": "Test page",
+        "subtitle": "Dynamic Subtitle"
+      },
+      "children": []
+    },
+    {
+      "type": "image-card",
+      "props": {
+        "heading": "Demo Heading",
+        "description": "Lorem Ipsum",
+        "imageLink": "https://ik.imagekit.io/flyde/Hirezy/Widget.png"
+      },
+      "children": []
+    }
+  ]
+}
